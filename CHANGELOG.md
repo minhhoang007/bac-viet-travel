@@ -4,6 +4,15 @@ All notable changes to this starter are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+## [1.28.2] - 2026-12-05
+
+Dependency updates only, no code changes.
+
+### Changed
+- `postgres` 3.4.9 → 4.1.1 (major; no code change needed, CI integration tests pass).
+- `next` / `eslint-config-next` 16.4.6, `better-auth` / `@better-auth/passkey` 1.7.28, `next-intl` 4.16.2, `@polar-sh/sdk` 1.3.3, `@aws-sdk/*` 3.1178, Playwright 1.65.1, Vitest 5.1.2, Tailwind 4.3.5 and other minor/patch updates.
+- GitHub Actions: `actions/cache` v6, `actions/upload-artifact` v7.
+
 ## [1.28.1] - 2026-10-27
 
 ### Fixed
